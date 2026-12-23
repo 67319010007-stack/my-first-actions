@@ -11,4 +11,4 @@ jobs:
 
   steps:
    - name: Say Hello
-     run: echo "Hello, Github Acions!"
+     run: echo "Hello, Github Actions!"
